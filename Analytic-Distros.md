@@ -1,0 +1,1 @@
+- consists of 3 components, Data Visualization, OBIEE, BI publisher
