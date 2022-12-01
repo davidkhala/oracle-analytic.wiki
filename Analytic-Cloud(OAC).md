@@ -93,8 +93,12 @@ Named User Plus (NUP) option
 - The actual OCPU assigned for NUP option is limited to 4 OCPU
 
 OCPU option
-- 1 OCPU for non-production
-  - cannot scale up more OCPU after provision
+- Not scalable shapes
+  - 1 OCPU for non-production
+  - 16/24/36/52 OCPUs
+- Scalable shapes:
+  - 2 - 8 OCPUs scale to 8 OCPUs
+  - 10 - 12 OCPUs scale to 12 OCPUs
 
 # Limitation
 - [Row limit per provisioned OCPU](https://docs.oracle.com/en/cloud/paas/analytics-cloud/acsom/create-services-oracle-analytics-cloud.html#GUID-164D8568-9AE3-4A74-9F1A-0D87B78713C9)
