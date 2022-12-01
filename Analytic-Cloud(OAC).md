@@ -91,6 +91,7 @@ Named User Plus (NUP) option
 - NUP cannot be configured as BYOL
 - Minimum NUP is 10
 - The actual OCPU assigned for NUP option is limited to 4 OCPU
+
 OCPU option
 - 1 OCPU for non-production
   - cannot scale up more OCPU after provision
