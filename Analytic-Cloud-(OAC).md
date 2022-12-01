@@ -48,23 +48,6 @@ Private Access Channel is recommended by Oracle for new connections to private d
 ![image](https://user-images.githubusercontent.com/7227589/197136528-cbf4e83c-7b28-4d2b-8b9d-ef4de2c65599.png)
 
 ### Remote Data Gateway (RDG)
-[Download index page](https://www.oracle.com/middleware/technologies/oac-downloads.html#)
-
-Enable RDG on OAC
-- OAC menu item Console --> Remote Data Connectivity --> Enable Data Gateway
-- If we disable RDG, all existing connection relying on RDG will disappear
-
-RDG Agents setup
-- Supported OS:
-  - Mac
-  - Windows
-  - Linux Desktop
-     - For Linux server, please refers to [A-Team Chronicles: Installing Oracle Analytics Cloud Remote Data Gateway Silently](https://www.ateam-oracle.com/post/installing-oracle-analytics-cloud-remote-data-gateway-silently)
-- Installation
-  - [A-team blog: RDG index](https://www.ateam-oracle.com/post/deploying-remote-data-gateway-in-oracle-analytics-cloud-for-data-visualization)
-  - [Help Center](https://docs.oracle.com/en/cloud/paas/analytics-cloud/acsds/connect-premises-data-sources-using-data-gateway.html)
-- Configure
-  - [A-team blog](https://www.ateam-oracle.com/post/completing-the-deployment-of-remote-data-gateway-for-oracle-analytics-cloud) 
 
 ## Portable, backup and recovery
 ### Data Visualization Portable
