@@ -13,6 +13,7 @@ Welcome to the Oracle Analytic wiki!
 
 [Choose the right Modeling tool](https://docs.oracle.com/en/cloud/paas/analytics-cloud/acsmd/modeling-enterprise-data.html#GUID-704D9499-0725-453A-9064-3FBF5A9282D6)
 
-# BI tool ranking
+# BI tool Market
 [OAC:87/100](https://www.selecthub.com/business-intelligence-tools/)
+
 
