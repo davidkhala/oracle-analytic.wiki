@@ -16,6 +16,8 @@ It is not recommended to adopt active-active deployment. Per customer reference,
 [Active-passive](https://docs.oracle.com/en/middleware/bi/analytics-server/administer-oas/components-clustered-environment.html#GUID-42905AFA-ED39-458F-9096-C8932D4F3C10)
 ## OAS on OCI MarketPlace 
 OAS on OCI MarketPlace is for customer who can use public cloud but they want to manage the instance by themselves.
+[PDF](https://docs.oracle.com/en/middleware/bi/analytics-server/deploy-oas-cloud/deploying-oracle-analytics-server-oracle-cloud.pdf)
+
 ### [RCU](https://github.com/davidkhala/oracle-PaaS-collection/blob/main/analytic/OAS/RCU.md)
 ### [Installation](https://github.com/davidkhala/oracle-PaaS-collection/blob/main/analytic/OAS/README.md)
 
@@ -28,5 +30,6 @@ OAS on OCI MarketPlace is for customer who can use public cloud but they want to
 Oracle Analytics Server
 - classic home: `http(s)://<OAS_Public_IP_Address>:9502/analytics`
 - new home: `http(s)://<OAS_Public_IP_Address>:9502/dv/ui`
+
 Oracle Analytics Publisher
 - `http(s)://<OAS_IP_address>:9502/xmlpserver`
