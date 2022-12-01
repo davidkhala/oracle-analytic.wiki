@@ -47,7 +47,7 @@ Private Access Channel is recommended by Oracle for new connections to private d
 - [Help Center:Connect to Private Data Sources](https://docs.oracle.com/en/cloud/paas/analytics-cloud/acoci/manage-service-access-and-security.html#GUID-4DF3B518-2D7B-4C37-B4C8-3F35D68372F6)
 ![image](https://user-images.githubusercontent.com/7227589/197136528-cbf4e83c-7b28-4d2b-8b9d-ef4de2c65599.png)
 
-### Remote Data Gateway (RDG)
+### [Remote Data Gateway (RDG)](https://github.com/davidkhala/oracle-analytic/wiki/Remote-Data-Gateway-(RDG))
 
 ## Portable, backup and recovery
 ### Data Visualization Portable
