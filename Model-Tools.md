@@ -1,4 +1,4 @@
-# [Semantic Modeler (Preview)](../Semantic-Model-(preview))
+# [Semantic Modeler (Preview)](https://github.com/davidkhala/oracle-analytic/wiki/Semantic-Model-(preview))
 
 [Semantic Modeler replaces Data Modeler.](https://docs.oracle.com/en/cloud/paas/analytics-cloud/acmdg/oracle-analytics-data-modeling-tools.html)
 
