@@ -33,3 +33,5 @@ Oracle Analytics Server
 
 Oracle Analytics Publisher
 - `http(s)://<OAS_IP_address>:9502/xmlpserver`
+# Limitation
+- No comprehensive API 
