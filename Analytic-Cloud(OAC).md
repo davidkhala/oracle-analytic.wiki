@@ -1,15 +1,13 @@
-## Features
-## Private Access Channel
-- [A-Team Series](https://www.ateam-oracle.com/post/oracle-analytics-private-access-channel-series)
-- [Help Center:Connect to Private Data Sources](https://docs.oracle.com/en/cloud/paas/analytics-cloud/acoci/manage-service-access-and-security.html#GUID-4DF3B518-2D7B-4C37-B4C8-3F35D68372F6)
-
-## Features under Preview
-Preview features are features disabled by default but to be released. To enable it, go to `Console` -- `System settings` -- `Preview` section
+# Features
+Features under Preview
+- To enable them, go to `Console` -- `System settings` -- `Preview` section
 
 As of 2022.11
 - Generic Rest Connector
 - Excel Export
 - Semantic Modeler
+
+
 
 ## Connect Data source
 - [Rest API](https://blogs.oracle.com/analytics/post/connect-oracle-analytics-to-rest-api-data-sources)
@@ -18,6 +16,9 @@ As of 2022.11
 - OCI query service: A new option to connect flat files in Object Storage from OAC
   - reuse ADB adapter with username `project`
 - If you want data modelers to be able to use these connection details, check **System connection**
+- Data source cache control
+  - In Dataset view -> Choose the table -> Click button at top-right "Edit Definition" -> "Data Access"数据访问 to "Live" 实时 | "Automatic Caching"
+
 ## OCI service Integration
 [OCI Vision](https://docs.oracle.com/en/cloud/paas/analytics-cloud/acubi/integrate-oracle-analytics-cloud-oci-vision.html#GUID-DD87FD38-176B-4D0C-83B1-8106263DAC98)
 - Setup
@@ -32,9 +33,6 @@ Data Set
   - Option: exclude before loading (useful when a column will crash OAC profiling process)
   - Option: Delete/Hide Column after loading
 - [Data quality insights](https://docs.oracle.com/en/cloud/paas/analytics-cloud/tutorial-data-quality_insights/index.html)
-# Cache control
-Data source cache
-- In Dataset view -> Choose the table -> Click button at top-right "Edit Definition" -> "Data Access"数据访问 to "Live" 实时 | "Automatic Caching"
 
 # Security 
 ## User Access
@@ -43,20 +41,20 @@ Share in OAC instance level
 Share the workbook
 
 Share the workbook folder
-## Remote Data Connectivity
-Data Gateway replaces the Remote Data Connector utility that was used in earlier releases. Oracle recommends using Data Gateway for remote connections, except when connecting to remote Oracle Essbase data sources, in which case you should continue to use Remote Data Connector.
-
-Private Access Channel is now available in Oracle Analytics and is recommended by Oracle for new connections to private data sources. 
+## Private Access Channel (PAC)
+Private Access Channel is recommended by Oracle for new connections to private data sources. 
+- [A-Team Series](https://www.ateam-oracle.com/post/oracle-analytics-private-access-channel-series)
+- [Help Center:Connect to Private Data Sources](https://docs.oracle.com/en/cloud/paas/analytics-cloud/acoci/manage-service-access-and-security.html#GUID-4DF3B518-2D7B-4C37-B4C8-3F35D68372F6)
+![image](https://user-images.githubusercontent.com/7227589/197136528-cbf4e83c-7b28-4d2b-8b9d-ef4de2c65599.png)
 
 ### Remote Data Gateway (RDG)
 [Download index page](https://www.oracle.com/middleware/technologies/oac-downloads.html#)
 
-OAC setup
-1. Enable RDG
-    - OAC menu item Console --> Remote Data Connectivity --> Enable Data Gateway
-    - If we disable RDG, all existing connection relying on RDG will disappear
+Enable RDG on OAC
+- OAC menu item Console --> Remote Data Connectivity --> Enable Data Gateway
+- If we disable RDG, all existing connection relying on RDG will disappear
 
-Agents setup
+RDG Agents setup
 - Supported OS:
   - Mac
   - Windows
@@ -68,11 +66,7 @@ Agents setup
 - Configure
   - [A-team blog](https://www.ateam-oracle.com/post/completing-the-deployment-of-remote-data-gateway-for-oracle-analytics-cloud) 
 
-**Private Access Channel (PAC)**
-![image](https://user-images.githubusercontent.com/7227589/197136528-cbf4e83c-7b28-4d2b-8b9d-ef4de2c65599.png)
-
-
-## Portable
+## Portable, backup and recovery
 ### Data Visualization Portable
 DV Export
   - In DV console, Click to top-right button Export -> "File" -> Powerpoint, PDF or Image format suupported ![image](https://user-images.githubusercontent.com/7227589/197160171-c1b002da-c475-4d05-ac33-76208175cdf2.png)
@@ -101,7 +95,6 @@ OCPU option
 - 1 OCPU for non-production
   - cannot scale up more OCPU after provision
 
-
 # Limitation
 - [Row limit per provisioned OCPU](https://docs.oracle.com/en/cloud/paas/analytics-cloud/acsom/create-services-oracle-analytics-cloud.html#GUID-164D8568-9AE3-4A74-9F1A-0D87B78713C9)
 - File-based dataset
@@ -111,7 +104,9 @@ OCPU option
   - 请在唯一值数量少于 100 个的数据上重试
 - Data source schema change cannot be refresh
   - Sometime, try to clear cache of your browser
-- Unsupported feature: guest access
+
+Unsupported features
+- guest access
   - In OAS, report (Analytics Publisher) can be access by user without login in guest folder.
   - Guest access is not supported with SSO. So it exlude Analytic Cloud
 
