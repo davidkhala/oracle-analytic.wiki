@@ -86,7 +86,7 @@ You can export analyses results to various formats, including data and formattin
 
 # Price note
 - Uploaded files to internal Object Storage will charge fee
-## BYOL
+
 Named User Plus (NUP) option
 - NUP cannot be configured as BYOL
 - Minimum NUP is 10
