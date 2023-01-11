@@ -1,5 +1,6 @@
 - OAS is CPU-intensive workload
 - [OAS vs OAC](https://docs.oracle.com/en/middleware/bi/analytics-server/whats-different-oas/index.html#OASWD-GUID-5D7E3560-EE10-4801-969F-6EFBF9236C87)
+- Support policy, plan, timeline. [Oracle Analytics Server Error Correction Support Policy and Dates (Doc ID 2775561.1)](https://support.oracle.com/knowledge/Enterprise%20Performance%20Management%20and%20Business%20Intelligence/2775561_1.html)
 
 # User AuthN
 - By default, OAS uses Weblogic user AuthN
