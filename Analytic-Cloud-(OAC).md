@@ -27,6 +27,7 @@ As of 2022.11
 ## OAC API
 [Help Center](https://docs.oracle.com/en/cloud/paas/analytics-cloud/acapi/index.html)
 
+[Analytics Client Tool for OAC](https://www.oracle.com/middleware/technologies/oac-tools-downloads.html#)
 ## Data Preparation
 Data Set
 - Exclude a column 
